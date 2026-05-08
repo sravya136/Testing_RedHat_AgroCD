@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpenShift GitOps HTML App</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #222;
+      text-align: center;
+      padding: 80px;
+    }
+
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      max-width: 600px;
+      margin: auto;
+    }
+
+    h1 {
+      color: #d71920;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    .status {
+      margin-top: 20px;
+      padding: 12px;
+      background: #e6ffed;
+      color: #116329;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hello from OpenShift!</h1>
+    <p>This is a simple HTML page deployed using OpenShift GitOps / Argo CD.</p>
+
+    <div class="status">
+      GitOps deployment is working successfully.
+    </div>
+  </div>
+</body>
+</html>
